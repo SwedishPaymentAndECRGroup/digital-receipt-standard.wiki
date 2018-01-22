@@ -9,5 +9,8 @@ Welcome to the digital-receipt-standard wiki!
 
 **Q:What types of receipts are supported?**
 
-**A:** This standard aims to support sales receipts within retail.
+**A:** This standard aims to support sales receipts within retail. 
 
+**Q: Do the fields that are considered mandatory by the Swedish tax agency need to be included as separate properties in the xml?** 
+
+**A:** No, they can be included as ReceiptLines or as an Image in the ReceiptImage instead if that is more convenient. As long as the information is contained in the xml and can be reproduced as a human readable text it is considered a valid receipt.
